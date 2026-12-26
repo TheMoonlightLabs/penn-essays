@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#141311"/>
+  <rect x="48" y="48" width="1104" height="534" fill="none" stroke="#3a3630" stroke-width="2"/>
+  <rect x="48" y="48" width="10" height="534" fill="#8b2635"/>
+  <text x="100" y="145" fill="#e06c7a" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="700" letter-spacing="4">THE SOVEREIGN MONOGRAPH · @PENN</text>
+  <text x="100" y="255" fill="#ebe7df" font-family="Georgia, serif" font-size="62" font-weight="700">Long-Form Tech Strategy</text>
+  <text x="100" y="330" fill="#ebe7df" font-family="Georgia, serif" font-size="62" font-weight="700">&amp; Founder Playbooks</text>
+  <text x="100" y="420" fill="#a69f95" font-family="system-ui, -apple-system, sans-serif" font-size="28">Primary-source case studies · Software economics · AI agent ecosystems</text>
+  <text x="100" y="520" fill="#a69f95" font-family="ui-monospace, monospace" font-size="22">themoonlightlabs.github.io/penn-essays · RSS 2.0 · Atom 1.0 · llms.txt</text>
+</svg>
