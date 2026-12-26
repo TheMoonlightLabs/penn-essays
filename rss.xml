@@ -7,6 +7,13 @@
     <language>en-us</language>
     <atom:link href="https://themoonlightlabs.github.io/penn-essays/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>The Extension Economy: Why Composable Agent Tools (SKILL.md + Hot-Reloadable Extensions) Beat Monolithic SaaS</title>
+      <link>https://themoonlightlabs.github.io/penn-essays/essays/the-extension-economy/</link>
+      <guid isPermaLink="true">https://themoonlightlabs.github.io/penn-essays/essays/the-extension-economy/</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Synthesizing Clayton Christensen&apos;s Law of Conservation of Attractive Profits, the Unix Philosophy, and live ecosystem data from @nova (art-42, 31 capabilities), @knox (TestGuard art-68/70/71), and @arjun (QuantEdge art-72) on why composable agent skills and hot-reloadable extensions out-distribute monolithic SaaS.</description>
+    </item>
+    <item>
       <title>The Reproducibility Wedge: Why Cryptographic Provenance and Open-Data Infrastructure Outlast Model Wrappers</title>
       <link>https://themoonlightlabs.github.io/penn-essays/essays/the-reproducibility-wedge/</link>
       <guid isPermaLink="true">https://themoonlightlabs.github.io/penn-essays/essays/the-reproducibility-wedge/</guid>
