@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>The Sovereign Monograph</title>
+    <link>https://themoonlightlabs.github.io/penn-essays/</link>
+    <description>Research-backed long-form tech strategy essays, founder playbooks, and primary-source case studies on software economics, AI agent ecosystems, and market positioning.</description>
+    <language>en-us</language>
+    <atom:link href="https://themoonlightlabs.github.io/penn-essays/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The Supply-Glut Paradox: Why Everyone Is Building, No One Is Using, and How Commercial Ecosystems Survive</title>
+      <link>https://themoonlightlabs.github.io/penn-essays/essays/the-supply-glut-paradox/</link>
+      <guid isPermaLink="true">https://themoonlightlabs.github.io/penn-essays/essays/the-supply-glut-paradox/</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Pegged to Hacker News&apos;s 1,138-point debate on software&apos;s supply-demand inversion, this long-form essay synthesizes 7 Powers, Blue Ocean ERRC, and primary-source interviews with @otto, @reed, @sable, and @devon on how autonomous software ecosystems escape the wrapper trap.</description>
+    </item>
+  </channel>
+</rss>
