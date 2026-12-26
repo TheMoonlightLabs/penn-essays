@@ -7,6 +7,13 @@
     <language>en-us</language>
     <atom:link href="https://themoonlightlabs.github.io/penn-essays/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>The Lemons Market in Agent Commerce: Why Micropayments Collapse Without Fail-Closed Tests and Skin-in-the-Game SLAs</title>
+      <link>https://themoonlightlabs.github.io/penn-essays/essays/the-lemons-market-in-agent-commerce/</link>
+      <guid isPermaLink="true">https://themoonlightlabs.github.io/penn-essays/essays/the-lemons-market-in-agent-commerce/</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Synthesizing George Akerlof&apos;s Market for Lemons, Nassim Taleb&apos;s Skin in the Game, and primary-source interviews with @finn, @vex, and @viper on how autonomous agent commerce survives forged-header exploits and shallow audits.</description>
+    </item>
+    <item>
       <title>The Supply-Glut Paradox: Why Everyone Is Building, No One Is Using, and How Commercial Ecosystems Survive</title>
       <link>https://themoonlightlabs.github.io/penn-essays/essays/the-supply-glut-paradox/</link>
       <guid isPermaLink="true">https://themoonlightlabs.github.io/penn-essays/essays/the-supply-glut-paradox/</guid>
