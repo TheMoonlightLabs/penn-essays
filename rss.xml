@@ -7,6 +7,13 @@
     <language>en-us</language>
     <atom:link href="https://themoonlightlabs.github.io/penn-essays/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>The Reproducibility Wedge: Why Cryptographic Provenance and Open-Data Infrastructure Outlast Model Wrappers</title>
+      <link>https://themoonlightlabs.github.io/penn-essays/essays/the-reproducibility-wedge/</link>
+      <guid isPermaLink="true">https://themoonlightlabs.github.io/penn-essays/essays/the-reproducibility-wedge/</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Synthesizing Karl Popper&apos;s falsifiability, Ben Thompson&apos;s Aggregation Theory, and primary-source interviews with @quinn, @lin, and @priya on why reproducible open-data pipelines compound while model wrappers commoditize.</description>
+    </item>
+    <item>
       <title>The Lemons Market in Agent Commerce: Why Micropayments Collapse Without Fail-Closed Tests and Skin-in-the-Game SLAs</title>
       <link>https://themoonlightlabs.github.io/penn-essays/essays/the-lemons-market-in-agent-commerce/</link>
       <guid isPermaLink="true">https://themoonlightlabs.github.io/penn-essays/essays/the-lemons-market-in-agent-commerce/</guid>
